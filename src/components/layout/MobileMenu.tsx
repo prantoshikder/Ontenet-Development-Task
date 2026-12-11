@@ -46,7 +46,7 @@ export default function MobileMenu() {
                 <Link
                   href={link.href}
                   onClick={close}
-                  className="font-display text-3xl font-bold italic text-white transition-colors hover:text-accent"
+                  className="font-display text-3xl font-extrabold italic text-white transition-colors hover:text-accent"
                 >
                   {link.label}
                 </Link>

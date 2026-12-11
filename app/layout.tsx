@@ -10,7 +10,7 @@ const outfit = Outfit({
 const kanit = Kanit({
   variable: "--font-kanit",
   subsets: ["latin"],
-  weight: ["700", "800"],
+  weight: "800", // only ExtraBold is used (title + drawer links): one font file fewer
   style: ["italic"],
 });
 

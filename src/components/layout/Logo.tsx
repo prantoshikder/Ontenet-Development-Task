@@ -1,3 +1,4 @@
+import logoImage from "@/public/images/logo/brand-logo.png";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -15,10 +16,8 @@ export default function Logo({ onClick, preload = true }: LogoProps) {
       className="inline-flex shrink-0"
     >
       <Image
-        src="/images/logo/brand-logo.png"
+        src={logoImage}
         alt="NITRO"
-        width={144}
-        height={33}
         preload={preload}
         className="h-4 w-auto lg:h-4.5"
       />
